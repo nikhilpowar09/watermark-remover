@@ -1,0 +1,16 @@
+# ─────────────────────────────────────────────────────────
+#  requirements.txt  —  Watermark Remover
+# ─────────────────────────────────────────────────────────
+
+# Core computer-vision stack
+opencv-python>=4.8.0          # Classical inpainting (Telea / NS), masking, blending
+numpy>=1.24.0                  # Array operations
+Pillow>=10.0.0                 # Optional image I/O helper
+
+# ── Optional: Deep-learning inpainting (LaMa) ────────────
+# Uncomment if you want neural inpainting for large masked areas.
+# Requires a GPU (CUDA) for practical speed; CPU works but is slow.
+#
+# torch>=2.1.0
+# torchvision>=0.16.0
+# simple-lama-inpainting>=0.1.0   # pip wrapper for LaMa model
